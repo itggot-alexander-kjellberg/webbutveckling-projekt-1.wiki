@@ -1,6 +1,8 @@
-#### 20/9 - 2018
+#### DATUM
 vad gick bra?
 
-vad hade jag för problem
+vad hade vi för problem
+
+vad hade vi för problem
 
 vad ska vi göra nästa gång
