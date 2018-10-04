@@ -2,7 +2,7 @@
 vad gick bra?
 Att skapa CSS- och HTML-filernas grunder. Att göra en header och lägga till en bakgrund på sidan. Påbörjan av en övre navbar.
 
-vad hade vi för problem
+vad hade vi för problem?
 hur vi ska hantera vårt grid inuti main-delen.
 
 vad ska vi göra nästa gång?
