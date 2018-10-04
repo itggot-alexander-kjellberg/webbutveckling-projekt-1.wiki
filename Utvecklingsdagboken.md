@@ -1,26 +1,26 @@
-#### 2018-10-04
-## vad gick bra?
+## 2018-10-04
+#### vad gick bra?
 Att skapa CSS- och HTML-filernas grunder. Att göra en header och lägga till en bakgrund på sidan. Påbörjan av en övre navbar.
 
-## vad hade vi för problem? 
+#### vad hade vi för problem? 
 hur vi ska hantera vårt grid inuti main-delen.
 
-## vad ska vi göra nästa gång? 
+#### vad ska vi göra nästa gång? 
 Jobba med main och footer på startsidan
 
-#### 2018-09-20
-vad gick bra?
+## 2018-09-20
+#### vad gick bra?
 Första sidans skiss och idéen för sidan
 
-vad hade vi för problem?
+#### vad hade vi för problem?
 Hitta källor för bilder
 
-vad ska vi göra nästa gång?
+#### vad ska vi göra nästa gång?
 Skissa mer
 
-#### DATUM
-vad gick bra?
+## DATUM
+#### vad gick bra?
 
-vad hade vi för problem
+#### vad hade vi för problem
 
-vad ska vi göra nästa gång
+#### vad ska vi göra nästa gång
