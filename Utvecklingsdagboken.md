@@ -1,10 +1,12 @@
 #### 2018-10-04
-vad gick bra?
+##vad gick bra?
 Att skapa CSS- och HTML-filernas grunder. Att göra en header och lägga till en bakgrund på sidan. Påbörjan av en övre navbar.
 
-vad hade vi för problem? hur vi ska hantera vårt grid inuti main-delen.
+##vad hade vi för problem? 
+hur vi ska hantera vårt grid inuti main-delen.
 
-vad ska vi göra nästa gång? Jobba med main och footer på startsidan
+##vad ska vi göra nästa gång? 
+Jobba med main och footer på startsidan
 
 #### 2018-09-20
 vad gick bra?
