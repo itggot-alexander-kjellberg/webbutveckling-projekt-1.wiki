@@ -1,3 +1,13 @@
+## 2018-10-11
+#### vad gick bra?
+Att göra layout
+
+#### vad hade vi för problem
+Tiden, att begränsa den ena kolumnens bredd i main-delen, att minska höjden på vår övre nav-bar.
+
+#### vad ska vi göra nästa gång
+Jobba med de andra två html-filerna, justera höjden på hela startsidan och i övre nav-baren. Lägga till innehåll i main.
+
 ## 2018-10-04
 #### vad gick bra?
 Att skapa CSS- och HTML-filernas grunder. Att göra en header och lägga till en bakgrund på sidan. Påbörjan av en övre navbar.
