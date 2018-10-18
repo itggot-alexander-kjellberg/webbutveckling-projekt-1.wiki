@@ -1,3 +1,13 @@
+## 2018-10-18
+#### vad gick bra?
+Få grunder för alla html's, vi fixade så vi har bara en css fil
+
+#### vad hade vi för problem
+Github krångel och bilder
+
+#### vad ska vi göra nästa gång
+fixa hyperlänkarna i sidan, mer bilder och innehåll i album och fakta
+
 ## 2018-10-11
 #### vad gick bra?
 Att göra layout
